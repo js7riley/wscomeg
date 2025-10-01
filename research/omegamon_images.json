@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "title": "IBM OMEGAMON Technical Images",
+    "description": "Collection of screenshots, diagrams, and interface images for OMEGAMON suite",
+    "last_updated": "2025-10-01",
+    "total_images": 25
+  },
+  "categories": [
+    {
+      "category": "Enhanced 3270 UI Screenshots",
+      "images": [
+        {
+          "title": "OMEGAMON Enhanced 3270 UI Sample Screen",
+          "url": "https://davideellis.wordpress.com/wp-content/uploads/2012/08/1-samplee3270screen.jpg",
+          "width": 800,
+          "height": 522,
+          "source": "David E. Ellis - WordPress.com",
+          "description": "Sample Enhanced 3270 UI screen showing main workspace"
+        },
+        {
+          "title": "Enhanced 3270 UI Screen Parts",
+          "url": "https://davideellis.wordpress.com/wp-content/uploads/2012/08/2-screenparts.jpg",
+          "width": 800,
+          "height": 522,
+          "source": "David E. Ellis - WordPress.com",
+          "description": "Detailed view of Enhanced 3270 UI screen components"
+        },
+        {
+          "title": "Dashboard Edition in Enhanced 3270 UI",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiST4BsEt2yp-WvEATf4kKHkpfetI6M6TCnogelzxTlCt2qEt_mdvzgXVeAh1nghQwpZ9MH-4TRd26VbmRVkj4oayXVxINvDmGLhDafd_OxCDcv653wPJAXl-AvPBkdiQryoJ-HghtOK18/s1600/TOM+DE.jpg",
+          "width": 1280,
+          "height": 720,
+          "source": "IBMzManage",
+          "description": "Dashboard Edition features in OMEGAMON Enhanced 3270 UI"
+        }
+      ]
+    },
+    {
+      "category": "Monitoring Workspaces",
+      "images": [
+        {
+          "title": "OMEGAMON Data Requester with Grafana",
+          "url": "https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/AByvc2QPRWeN75jzh07L_main_db.png",
+          "width": 1911,
+          "height": 898,
+          "source": "IBM TechXchange Community",
+          "description": "OMEGAMON Data Requester bridging monitoring with Grafana interface"
+        },
+        {
+          "title": "OMEGAMON Five Minute Guide Workspace",
+          "url": "https://www.longpelaexpertise.com.au/ezine/images/OmegamonFiveMinutes2.png",
+          "width": 430,
+          "height": 247,
+          "source": "Longpela Expertise",
+          "description": "Quick reference workspace view for OMEGAMON"
+        },
+        {
+          "title": "IBM Z OMEGAMON AI for Networks Workspace",
+          "url": "https://dw1.s81c.com//IMWUC/MessageImages/2af5faef0f7d4d7bb8cbe239621b9586.png",
+          "width": 1157,
+          "height": 723,
+          "source": "IBM TechXchange Community",
+          "description": "OMEGAMON AI for Networks monitoring workspace"
+        }
+      ]
+    },
+    {
+      "category": "DB2 Performance Expert",
+      "images": [
+        {
+          "title": "OMEGAMON DB2 Extended Insight",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPCPr0k20-iGTsPjbPCbJmTo-NhCowgC0OGbD99BudANHpWV7lQ1HrY8SHzJyqPnkverFL8KpyAMbNQPfIOgKgDKMD_FdFXFltGx5EniIsR3ESNdiydcOm3oOwREDmoFywcPvH35qCAkQ3/s1600/Extended+insight.jpg",
+          "width": 960,
+          "height": 720,
+          "source": "Tivoli With A z",
+          "description": "Extended Insight feature in OMEGAMON for DB2"
+        },
+        {
+          "title": "OMEGAMON DB2 Report JCL Generation",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJ66qKykr97vpJc1EpHws2BVmdX8ypzkZUKWgrh6S20waMq_37-yFPEBxmW3OpJWTOWoq3YSWdQIRy7MXxoldSRuAaAg1gcNMuCFfbFXxEl0rtuJ88jf2o_ORv1FNkcjALP8saJqnj2Bs3/s1600/OM+DB2+JCL.jpg",
+          "width": 960,
+          "height": 720,
+          "source": "Tivoli With A z",
+          "description": "Easy way to generate OMEGAMON DB2 report JCL"
+        },
+        {
+          "title": "OMEGAMON for Db2 Q2 2025 Enhancements",
+          "url": "https://dw1.s81c.com//IMWUC/MessageImages/303d5787fd734e4899e4f1c1c3b4011f.png",
+          "width": 1112,
+          "height": 325,
+          "source": "IBM TechXchange Community",
+          "description": "Latest enhancements in OMEGAMON for Db2"
+        }
+      ]
+    },
+    {
+      "category": "CICS Monitoring",
+      "images": [
+        {
+          "title": "OMEGAMON XE for CICS Navigation",
+          "url": "https://davideellis.wordpress.com/wp-content/uploads/2012/02/nav1-2.jpg",
+          "width": 641,
+          "height": 431,
+          "source": "David E. Ellis - WordPress.com",
+          "description": "Navigation interface for OMEGAMON XE for CICS"
+        },
+        {
+          "title": "OMEGAMON CICS Related Tasks",
+          "url": "https://davideellis.wordpress.com/wp-content/uploads/2012/02/relatedtasks-11.jpg",
+          "width": 641,
+          "height": 431,
+          "source": "David E. Ellis - WordPress.com",
+          "description": "Related tasks view in OMEGAMON for CICS"
+        }
+      ]
+    },
+    {
+      "category": "Threshold Configuration",
+      "images": [
+        {
+          "title": "Setting Thresholds in Enhanced 3270 UI",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxMKnuz6NOno8AhHjxNW8BEDOPbbIyPqJsliiI-BX5W94fCiR1P7sWERpbocILSv-tq4o_V1Sf6zEZn12-LqCcz86KMWUHhOcQDc4rivJO1Sio4fMrsodcajRF2kUQjc4-GzdWXvlfb4Ra/s1600/Setting+Threshold+Highlighting+In+Enhanced+3270+UI.jpg",
+          "width": 960,
+          "height": 720,
+          "source": "Tivoli With A z",
+          "description": "Threshold highlighting configuration in Enhanced 3270 UI"
+        },
+        {
+          "title": "Threshold Configuration Interface",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCGjOD3l0FqwcvkseFusoaPq7kzo7A_qzY37KoOpjHCU7ZJT2gC2_ZwrNwXac_v83wumjpcfqZD0O-ictH1ZIlplz_dyILgSFp0lyLwdR9DI0fCSSHS8ZxIO4cQk_2Sbp6IS7HzhC31PE0/s640/tom+thresholds.jpg",
+          "width": 640,
+          "height": 480,
+          "source": "Tivoli With A z",
+          "description": "Threshold configuration interface in OMEGAMON"
+        }
+      ]
+    },
+    {
+      "category": "Configuration Manager",
+      "images": [
+        {
+          "title": "Configuration Manager EXCLRPT Output",
+          "url": "https://dw1.s81c.com//IMWUC/MessageImages/51e0cd95819b4f48b99032ebb57cf0cf.png",
+          "width": 606,
+          "height": 351,
+          "source": "IBM TechXchange Community",
+          "description": "Understanding Configuration Manager EXCLRPT output"
+        },
+        {
+          "title": "IBM Z Configuration Manager Installation",
+          "url": "https://i.ytimg.com/vi/6tMZrXbONcM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720,
+          "source": "YouTube",
+          "description": "Configuration Manager installation interface"
+        }
+      ]
+    },
+    {
+      "category": "Cloud Pak Integration",
+      "images": [
+        {
+          "title": "Cloud Pak for Watson AIOps Architecture",
+          "url": "https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/h69nXYQBqmvdoGb2rRAW_WAIOps.png",
+          "width": 1616,
+          "height": 760,
+          "source": "IBM TechXchange Community",
+          "description": "IBM Cloud Pak for Watson AIOps architecture overview"
+        },
+        {
+          "title": "Instana to Cloud Pak AIOps Integration",
+          "url": "https://dw1.s81c.com//IMWUC/MessageImages/1def8ed440284234af1149edb6c00010.jpg",
+          "width": 1974,
+          "height": 862,
+          "source": "IBM TechXchange Community",
+          "description": "Integration architecture between Instana and Cloud Pak for Watson AIOps"
+        },
+        {
+          "title": "Cloud Pak AIOps 4 Architecture",
+          "url": "https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/zK82q8FCTlalBzPzb2cz_AIOps_4_architecture.png",
+          "width": 1703,
+          "height": 898,
+          "source": "IBM TechXchange Community",
+          "description": "Cloud Pak for AIOps 4 architecture diagram"
+        }
+      ]
+    },
+    {
+      "category": "Product Overview",
+      "images": [
+        {
+          "title": "IBM Z OMEGAMON AI for z/OS Leadspace",
+          "url": "https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/creative-assets/s-migr/ul/g/6c/c7/omegamon-for-zos-leadspace.component.xl.ts=1713445262450.png/content/adobe-cms/us/en/products/z-omegamon-ai-zos/_jcr_content/root/leadspace_container/leadspace",
+          "width": 1584,
+          "height": 633,
+          "source": "IBM",
+          "description": "IBM Z OMEGAMON AI for z/OS product overview"
+        },
+        {
+          "title": "OMEGAMON for IMS Product Overview",
+          "url": "https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/creative-assets/s-migr/ul/g/a2/c5/ibm-z-omegamon-for-ims-on-z-os.component.crop-3by2-xl.ts=1731426235712.png/content/adobe-cms/us/en/products/omegamon-for-ims-on-zos/jcr:content/root/leadspace_container/leadspace_expanded",
+          "width": 737,
+          "height": 491,
+          "source": "IBM",
+          "description": "OMEGAMON for IMS on z/OS product overview"
+        }
+      ]
+    },
+    {
+      "category": "Tivoli Enterprise Portal",
+      "images": [
+        {
+          "title": "Tivoli Enterprise Portal Workspace View",
+          "url": "https://i.ytimg.com/vi/YAB9dtQN6-E/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720,
+          "source": "YouTube",
+          "description": "Tivoli Enterprise Portal workspace view tutorial"
+        },
+        {
+          "title": "Enhanced 3270 UI Deleted Subpanel",
+          "url": "https://davideellis.wordpress.com/wp-content/uploads/2012/08/12-deletedsubpanel.jpg",
+          "width": 799,
+          "height": 516,
+          "source": "David E. Ellis - WordPress.com",
+          "description": "Deleted subpanel view in Enhanced 3270 UI"
+        }
+      ]
+    },
+    {
+      "category": "General Interface",
+      "images": [
+        {
+          "title": "OMEGAMON Five Minute Guide Main Screen",
+          "url": "https://www.longpelaexpertise.com.au/ezine/images/OmegamonFiveMinutes1.png",
+          "width": 430,
+          "height": 302,
+          "source": "Longpela Expertise",
+          "description": "Main screen overview from OMEGAMON five minute guide"
+        },
+        {
+          "title": "OMEGAMON Five Minute Guide Navigation",
+          "url": "https://www.longpelaexpertise.com.au/ezine/images/OmegamonFiveMinutes3.png",
+          "width": 435,
+          "height": 330,
+          "source": "Longpela Expertise",
+          "description": "Navigation guide for OMEGAMON interface"
+        }
+      ]
+    }
+  ]
+}

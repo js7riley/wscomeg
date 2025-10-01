@@ -1,0 +1,195 @@
+{
+  "metadata": {
+    "title": "IBM OMEGAMON Official Documentation",
+    "description": "Curated collection of official IBM documentation for OMEGAMON suite",
+    "last_updated": "2025-10-01",
+    "total_links": 30
+  },
+  "categories": [
+    {
+      "category": "OMEGAMON XE for z/OS",
+      "links": [
+        {
+          "title": "OMEGAMON XE on z/OS 5.3.0 Documentation Library",
+          "url": "https://www.ibm.com/docs/en/omegamon-for-zos/5.3.0",
+          "description": "Main documentation library for OMEGAMON XE on z/OS including deployment and configuration guidance"
+        },
+        {
+          "title": "OMEGAMON XE on z/OS Product Overview",
+          "url": "https://www.ibm.com/docs/en/omegamon-for-zos/5.3.0",
+          "description": "Introduction to OMEGAMON XE for z/OS with real-time performance monitoring capabilities"
+        },
+        {
+          "title": "IBM Z OMEGAMON AI for z/OS Product Page",
+          "url": "https://www.ibm.com/products/z-omegamon-ai-zos",
+          "description": "Official product page with features and capabilities overview"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON XE for DB2 Performance Expert",
+      "links": [
+        {
+          "title": "OMEGAMON XE for DB2 PE 5.3.0 Product Overview",
+          "url": "https://www.ibm.com/docs/en/om-db2-pe/5.3.0?topic=53-product-overview",
+          "description": "Comprehensive performance analysis, monitoring, and tuning tool for DB2 on z/OS"
+        },
+        {
+          "title": "OMEGAMON XE for DB2 PE Quick Start Guide",
+          "url": "https://www.ibm.com/docs/en/om-db2-pe/5.3.0?topic=started-quick-start-guide",
+          "description": "Quick start guide for getting started with DB2 Performance Expert"
+        },
+        {
+          "title": "OMEGAMON XE for DB2 PE 5.5.0 Components Overview",
+          "url": "https://www.ibm.com/docs/en/om-db2-pe/5.5.0?topic=overview-components",
+          "description": "Detailed overview of DB2 Performance Expert components and architecture"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON XE for CICS",
+      "links": [
+        {
+          "title": "IBM Z OMEGAMON for CICS 5.6.0 User's Guide",
+          "url": "https://www.ibm.com/docs/en/omegamon-for-cics/5.6.0?topic=guide-omegamon-cics",
+          "description": "Comprehensive user guide for OMEGAMON XE for CICS with central management capabilities"
+        },
+        {
+          "title": "OMEGAMON for CICS 5.5.0 Introduction Guide",
+          "url": "https://www.ibm.com/docs/en/omegamon-for-cics/5.5.0?topic=guide-introducing-z-omegamon-cics",
+          "description": "Introduction to IBM Z OMEGAMON for CICS monitoring and management"
+        },
+        {
+          "title": "OMEGAMON for CICS Planning and Configuration",
+          "url": "https://www.ibm.com/docs/en/omegamon-for-cics/5.6.0?topic=planning-configuring",
+          "description": "Planning and configuration guide for OMEGAMON XE for CICS"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON XE for IMS",
+      "links": [
+        {
+          "title": "OMEGAMON XE for IMS 5.5.0 User's Guide",
+          "url": "https://www.ibm.com/docs/SSXS8U_5.5.0/com.ibm.omegamon_ims.doc/classic_ug/classic_landing.htm",
+          "description": "User guide with operational information about OMEGAMON for IMS"
+        },
+        {
+          "title": "OMEGAMON XE for IMS V5.3.0 General Availability Notes",
+          "url": "https://www.ibm.com/support/pages/omegamon-xe-ims-v530-general-availability-notes",
+          "description": "General availability notes and new features for OMEGAMON XE for IMS"
+        },
+        {
+          "title": "OMEGAMON for IMS Product Page",
+          "url": "https://www.ibm.com/products/omegamon-for-ims-on-zos",
+          "description": "Official product page for OMEGAMON for IMS on z/OS"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON XE for Messaging (MQ)",
+      "links": [
+        {
+          "title": "OMEGAMON XE for Messaging 7.3.0 Configuration Guide",
+          "url": "https://www.ibm.com/docs/en/om-msg/7.3.0?topic=configuration-configuring-omegamon-xe-messaging-zos-parmgen-method",
+          "description": "Configuration instructions for OMEGAMON XE for Messaging on z/OS"
+        },
+        {
+          "title": "OMEGAMON XE for Messaging Downloadable PDF Files",
+          "url": "https://www.ibm.com/docs/en/om-msg/7.3.0?topic=2-downloadable-pdf-files",
+          "description": "Downloadable documentation PDFs for OMEGAMON XE for Messaging"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON XE for Storage",
+      "links": [
+        {
+          "title": "OMEGAMON for Storage on z/OS 5.4.0 Documentation",
+          "url": "https://www.ibm.com/docs/en/om-stor/5.4",
+          "description": "Complete documentation for OMEGAMON for Storage on z/OS"
+        },
+        {
+          "title": "OMEGAMON for Storage Support Page",
+          "url": "https://www.ibm.com/support/pages/ibm-omegamon-storage-zos",
+          "description": "IBM Support page for OMEGAMON for Storage on z/OS"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON XE for Networks",
+      "links": [
+        {
+          "title": "OMEGAMON XE for Mainframe Networks 5.3.0 Documentation",
+          "url": "https://www.ibm.com/docs/en/omegamon-networks/5.3.0",
+          "description": "Documentation for monitoring TCP/IP and VTAM resources in z/OS environments"
+        },
+        {
+          "title": "OMEGAMON for Networks 5.5.0 Overview",
+          "url": "https://www.ibm.com/docs/en/omegamon-networks/5.5.0",
+          "description": "Product overview and monitoring capabilities for mainframe networks"
+        }
+      ]
+    },
+    {
+      "category": "Installation & Configuration",
+      "links": [
+        {
+          "title": "OMEGAMON Installation and Configuration Overview",
+          "url": "https://www.ibm.com/docs/en/om-shared?topic=omegamon-installation-configuration",
+          "description": "Overview of OMEGAMON installation and configuration procedures"
+        },
+        {
+          "title": "SMP/E Installation Components for z/OS",
+          "url": "https://www.ibm.com/docs/en/om-shared?topic=qsg-step-3-perform-smpe-installation-components-that-run-zos",
+          "description": "Step-by-step guide for SMP/E installation of OMEGAMON components"
+        },
+        {
+          "title": "Basic Upgrade Requirements",
+          "url": "https://www.ibm.com/docs/en/om-shared?topic=installation-basic-upgrade-requirements",
+          "description": "Requirements and procedures for upgrading OMEGAMON installations"
+        }
+      ]
+    },
+    {
+      "category": "Integration & Advanced Topics",
+      "links": [
+        {
+          "title": "OMEGAMON Shared Documentation 6.3.x Overview",
+          "url": "https://www.ibm.com/docs/en/om-shared?topic=63x-overview",
+          "description": "Overview of OMEGAMON integration with Tivoli Management Services"
+        },
+        {
+          "title": "IBM Z Integration for Observability",
+          "url": "https://www.ibm.com/products/z-integration-observability",
+          "description": "Integration of OMEGAMON metrics with AIOps platforms including Cloud Pak for Watson AIOps"
+        },
+        {
+          "title": "Enhanced 3270 UI Configuration",
+          "url": "https://www.ibm.com/docs/SSXS8U_5.5.0/com.ibm.omegamon_ims.doc/p_c/pcg_e3270ui_cfg.htm",
+          "description": "Configuration guide for OMEGAMON Enhanced 3270 User Interface"
+        },
+        {
+          "title": "Customizing Enhanced 3270 UI Initial Workspace",
+          "url": "https://www.ibm.com/support/pages/customizing-omegamon-enhanced-3270-ui-initial-workspace-and-log-profile",
+          "description": "Guide for customizing the initial workspace in Enhanced 3270 UI"
+        }
+      ]
+    },
+    {
+      "category": "Best Practices & Performance",
+      "links": [
+        {
+          "title": "OMEGAMON Best Practices and Performance Guidelines",
+          "url": "https://www.ibm.com/support/pages/sites/default/files/inline-files/$FILE/OMEGAMON%20Best%20Practices%20and%20Performance_Guidelines_V1%202020_0.pdf",
+          "description": "Comprehensive best practices and performance guidelines for OMEGAMON (PDF)"
+        },
+        {
+          "title": "IBM Tivoli Monitoring Beginners Guide",
+          "url": "https://www.longpelaexpertise.com.au/ezine/ITMBeginners.php",
+          "description": "Beginner's guide to IBM Tivoli Monitoring and OMEGAMON integration"
+        }
+      ]
+    }
+  ]
+}

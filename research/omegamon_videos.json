@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "title": "IBM OMEGAMON Educational Videos",
+    "description": "Curated collection of educational videos for OMEGAMON installation, configuration, and monitoring",
+    "last_updated": "2025-10-01",
+    "total_videos": 15
+  },
+  "categories": [
+    {
+      "category": "Installation & Configuration",
+      "videos": [
+        {
+          "title": "IBM Z Configuration Manager \u2013 Installing OMEGAMON in less than 30 minutes",
+          "url": "https://www.youtube.com/watch?v=6tMZrXbONcM",
+          "duration": "44:48",
+          "source": "GS UK Independent YouTube Channel",
+          "description": "Comprehensive tutorial on OMEGAMON installation using IBM Z Configuration Manager"
+        },
+        {
+          "title": "Enhanced OMEGAMON implementation and configuration with IBM Z",
+          "url": "https://www.youtube.com/watch?v=FuFTOmZO9YE",
+          "duration": "58:06",
+          "source": "GS UK Independent YouTube Channel",
+          "description": "Architecture overview, runtime environment setup, migration procedures, and configuration management"
+        },
+        {
+          "title": "IBM Z Monitoring Configuration Manager",
+          "url": "https://www.youtube.com/watch?v=FnsYKgxs7h0",
+          "duration": "11:53",
+          "source": "Rocket Software YouTube Channel",
+          "description": "Creating Runtime Environments (RTE) for OMEGAMON Agents"
+        }
+      ]
+    },
+    {
+      "category": "Enhanced 3270 UI",
+      "videos": [
+        {
+          "title": "Getting Started with IBM OMEGAMON E3270 UI Training Video",
+          "url": "https://mediacenter.ibm.com/media/Getting+Started+with+IBM+OMEGAMON+E3270+UI+Training+Video/1_pqvhsebu",
+          "duration": "N/A",
+          "source": "IBM Mediacenter",
+          "description": "Official IBM training video for getting started with Enhanced 3270 UI"
+        },
+        {
+          "title": "Getting Started with using E3270 UI with IBM OMEGAMON",
+          "url": "https://www.youtube.com/watch?v=B0RZy1LSz3o",
+          "duration": "N/A",
+          "source": "Rocket Software YouTube Channel",
+          "description": "Initial workspace setup and configuration tips for E3270 UI"
+        },
+        {
+          "title": "OMEGAMON Enhanced 3270: Events Console and Situations",
+          "url": "https://www.youtube.com/watch?v=LhfC9Qx2DCc",
+          "duration": "9:05",
+          "source": "YouTube",
+          "description": "Demonstration of Events Console and situation management in E3270 UI"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON for z/OS",
+      "videos": [
+        {
+          "title": "Introduction to IBM Z OMEGAMON Monitor for z/OS",
+          "url": "https://www.youtube.com/watch?v=UflJOFwTI1Q",
+          "duration": "9:37",
+          "source": "Rocket Software YouTube Channel",
+          "description": "E3270 UI navigation, service classes, LPAR overview, health checking"
+        },
+        {
+          "title": "IBM OMEGAMON XE For z/OS V5.1 Demo",
+          "url": "https://www.youtube.com/watch?v=H2e_--jlbRE",
+          "duration": "N/A",
+          "source": "YouTube",
+          "description": "Product demonstration of OMEGAMON XE for z/OS version 5.1"
+        },
+        {
+          "title": "Introducing IBM Z OMEGAMON Data Requester",
+          "url": "https://www.youtube.com/watch?v=aNTShlUl7qw",
+          "duration": "N/A",
+          "source": "YouTube",
+          "description": "New OMEGAMON UI with Grafana interface for modern monitoring"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON for DB2",
+      "videos": [
+        {
+          "title": "OMEGAMON for Db2 Batch Reporting Capabilities",
+          "url": "https://www.youtube.com/watch?v=LgxX3sSiRuw",
+          "duration": "N/A",
+          "source": "Rocket Software YouTube Channel",
+          "description": "Data collection, trace classes, and batch reporting architecture"
+        },
+        {
+          "title": "OMEGAMON for Db2 Performance Expert Features",
+          "url": "https://www.youtube.com/watch?v=665MaDS2XPE",
+          "duration": "N/A",
+          "source": "Rocket Software YouTube Channel",
+          "description": "Exception detection, root cause analysis, and threshold management"
+        },
+        {
+          "title": "CICS-DB2 Transaction Monitoring",
+          "url": "https://www.youtube.com/watch?v=AKuUMxRCQac",
+          "duration": "N/A",
+          "source": "Rocket Software YouTube Channel",
+          "description": "Db2 Query Monitor and SQL Performance Analyzer integration"
+        }
+      ]
+    },
+    {
+      "category": "OMEGAMON for CICS",
+      "videos": [
+        {
+          "title": "IBM Z OMEGAMON For CICS Service Level Analysis",
+          "url": "https://www.youtube.com/watch?v=bgpnK4ckv_4",
+          "duration": "4:12",
+          "source": "Rocket Software YouTube Channel",
+          "description": "Performance monitoring, service class details, and goal tracking"
+        },
+        {
+          "title": "Monitoring CICS and z/OS Connect Workload: Deep Dive",
+          "url": "https://www.youtube.com/watch?v=oTMw07Kj7Xk",
+          "duration": "10:32",
+          "source": "YouTube",
+          "description": "Problem detection techniques and task history analysis"
+        },
+        {
+          "title": "Setting Thresholds with IBM Z OMEGAMON for CICS",
+          "url": "https://www.youtube.com/watch?v=JdkWv3v8SZM",
+          "duration": "N/A",
+          "source": "YouTube",
+          "description": "Tutorial on configuring thresholds in OMEGAMON for CICS"
+        }
+      ]
+    }
+  ]
+}

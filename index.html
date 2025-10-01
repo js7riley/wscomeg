@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive guide to IBM OMEGAMON suite for systems programmers - installation, maintenance, and monitoring capabilities across z/OS and major subsystems">
+    <meta name="keywords" content="IBM OMEGAMON, z/OS monitoring, systems programming, OMEGAMON XE, DB2 Performance Expert, CICS monitoring, IMS monitoring">
+    <title>IBM OMEGAMON Suite - Complete Guide for Systems Programmers | zSYSPROG</title>
+    <link rel="icon" type="image/x-icon" href="images/owl.ico">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="images/owl.ico" alt="zSYSPROG Logo" class="nav-logo">
+                <span class="brand-text">zSYSPROG</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#overview" class="nav-link">Overview</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#installation" class="nav-link">Installation</a></li>
+                <li><a href="#configuration" class="nav-link">Configuration</a></li>
+                <li><a href="#monitoring" class="nav-link">Monitoring</a></li>
+                <li><a href="#integration" class="nav-link">Integration</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">IBM OMEGAMON Suite</h1>
+            <p class="hero-subtitle">Comprehensive Monitoring for z/OS Systems Programmers</p>
+            <p class="hero-description">
+                Master installation, configuration, and maintenance of OMEGAMON XE across z/OS environments.
+                Your complete guide to enterprise-class performance monitoring and management.
+            </p>
+            <div class="hero-buttons">
+                <a href="#overview" class="btn btn-primary">Get Started</a>
+                <a href="#products" class="btn btn-secondary">Explore Products</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section section-light">
+        <div class="container">
+            <h2 class="section-title">What is OMEGAMON?</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <div class="card-icon">📊</div>
+                    <h3>Real-Time Monitoring</h3>
+                    <p>Monitor z/OS systems and subsystems in real-time with comprehensive performance metrics, alerts, and dashboards.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">🔧</div>
+                    <h3>Systems Programming</h3>
+                    <p>Designed for sysprogs responsible for installing, configuring, and maintaining OMEGAMON across enterprise environments.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Performance Analysis</h3>
+                    <p>Deep performance analysis capabilities with historical data collection, trend analysis, and root cause identification.</p>
+                </div>
+                <div class="overview-card">
+                    <div class="card-icon">🔗</div>
+                    <h3>Enterprise Integration</h3>
+                    <p>Seamless integration with IBM Tivoli Monitoring, Cloud Pak for Watson AIOps, and other enterprise management tools.</p>
+                </div>
+            </div>
+
+            <div class="key-features">
+                <h3>Key Capabilities</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Comprehensive z/OS system monitoring</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>DB2, CICS, IMS, and MQ subsystem monitoring</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Enhanced 3270 user interface</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Customizable workspaces and dashboards</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Alert and threshold management</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Historical data collection and reporting</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>AI-powered insights and automation</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-check">✓</span>
+                        <span>Cloud Pak for Watson AIOps integration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">OMEGAMON Product Suite</h2>
+            <p class="section-intro">
+                The OMEGAMON XE family provides comprehensive monitoring across all major z/OS subsystems.
+                Each product is designed to deliver deep insights into specific components of your mainframe environment.
+            </p>
+
+            <div class="products-container">
+                <!-- OMEGAMON XE for z/OS -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>OMEGAMON XE for z/OS</h3>
+                        <span class="product-badge">Core Platform</span>
+                    </div>
+                    <p class="product-description">
+                        Foundation monitoring for z/OS operating systems. Provides real-time performance data,
+                        workload management, system availability monitoring, and comprehensive z/OS metrics.
+                    </p>
+                    <div class="product-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Real-time z/OS performance monitoring</li>
+                            <li>LPAR and system resource tracking</li>
+                            <li>Workload performance management</li>
+                            <li>System availability monitoring</li>
+                            <li>Enhanced 3270 UI with customizable workspaces</li>
+                            <li>Integration with IBM Tivoli Monitoring</li>
+                        </ul>
+                    </div>
+                    <div class="product-links">
+                        <a href="https://www.ibm.com/docs/en/omegamon-for-zos/5.3.0" target="_blank" class="btn btn-small">Documentation</a>
+                        <a href="https://www.ibm.com/products/z-omegamon-ai-zos" target="_blank" class="btn btn-small btn-outline">Product Page</a>
+                    </div>
+                </div>
+
+                <!-- OMEGAMON XE for DB2 Performance Expert -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>OMEGAMON XE for DB2 Performance Expert</h3>
+                        <span class="product-badge">Database</span>
+                    </div>
+                    <p class="product-description">
+                        Comprehensive performance analysis, monitoring, and tuning tool for DB2 on z/OS.
+                        Provides end-to-end SQL monitoring, buffer pool analysis, and exception detection.
+                    </p>
+                    <div class="product-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Real-time DB2 performance monitoring</li>
+                            <li>SQL Dashboard and query analysis</li>
+                            <li>Buffer pool optimization</li>
+                            <li>Exception detection and root cause analysis</li>
+                            <li>Batch reporting capabilities</li>
+                            <li>Historical trend analysis</li>
+                        </ul>
+                    </div>
+                    <div class="product-links">
+                        <a href="https://www.ibm.com/docs/en/om-db2-pe/5.3.0?topic=53-product-overview" target="_blank" class="btn btn-small">Documentation</a>
+                        <a href="https://www.ibm.com/docs/en/om-db2-pe/5.3.0?topic=started-quick-start-guide" target="_blank" class="btn btn-small btn-outline">Quick Start</a>
+                    </div>
+                </div>
+
+                <!-- OMEGAMON XE for CICS -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>OMEGAMON XE for CICS</h3>
+                        <span class="product-badge">Transaction Processing</span>
+                    </div>
+                    <p class="product-description">
+                        Monitor and manage CICS Transaction Server instances with clear visibility into
+                        application and system events. Anticipate performance problems and warn about critical events.
+                    </p>
+                    <div class="product-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>CICS transaction monitoring</li>
+                            <li>Service level analysis</li>
+                            <li>Performance goal tracking</li>
+                            <li>CICS Transaction Gateway monitoring</li>
+                            <li>Task history and analysis</li>
+                            <li>Proactive alerting for critical events</li>
+                        </ul>
+                    </div>
+                    <div class="product-links">
+                        <a href="https://www.ibm.com/docs/en/omegamon-for-cics/5.6.0?topic=guide-omegamon-cics" target="_blank" class="btn btn-small">Documentation</a>
+                        <a href="https://www.ibm.com/docs/en/omegamon-for-cics/5.6.0?topic=planning-configuring" target="_blank" class="btn btn-small btn-outline">Configuration</a>
+                    </div>
+                </div>
+
+                <!-- OMEGAMON XE for IMS -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>OMEGAMON XE for IMS</h3>
+                        <span class="product-badge">Database & Transactions</span>
+                    </div>
+                    <p class="product-description">
+                        Comprehensive monitoring for IMS environments including IMSplex support.
+                        Monitor coupling facility structures, shared queues, and database locks.
+                    </p>
+                    <div class="product-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>IMS transaction and database monitoring</li>
+                            <li>IMSplex environment support</li>
+                            <li>Coupling facility structure statistics</li>
+                            <li>Shared queue monitoring</li>
+                            <li>Database lock information</li>
+                            <li>Enhanced 3270 user interface</li>
+                        </ul>
+                    </div>
+                    <div class="product-links">
+                        <a href="https://www.ibm.com/docs/SSXS8U_5.5.0/com.ibm.omegamon_ims.doc/classic_ug/classic_landing.htm" target="_blank" class="btn btn-small">Documentation</a>
+                        <a href="https://www.ibm.com/products/omegamon-for-ims-on-zos" target="_blank" class="btn btn-small btn-outline">Product Page</a>
+                    </div>
+                </div>
+
+                <!-- OMEGAMON XE for Messaging -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>OMEGAMON XE for Messaging (MQ)</h3>
+                        <span class="product-badge">Messaging</span>
+                    </div>
+                    <p class="product-description">
+                        Monitor WebSphere MQ subsystems and application performance on z/OS.
+                        Track real-time status and critical performance data for messaging infrastructure.
+                    </p>
+                    <div class="product-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>WebSphere MQ subsystem monitoring</li>
+                            <li>Queue manager performance tracking</li>
+                            <li>Message flow analysis</li>
+                            <li>Channel monitoring</li>
+                            <li>Application performance analysis</li>
+                            <li>Real-time status information</li>
+                        </ul>
+                    </div>
+                    <div class="product-links">
+                        <a href="https://www.ibm.com/docs/en/om-msg/7.3.0?topic=configuration-configuring-omegamon-xe-messaging-zos-parmgen-method" target="_blank" class="btn btn-small">Documentation</a>
+                        <a href="https://www.ibm.com/docs/en/om-msg/7.3.0?topic=2-downloadable-pdf-files" target="_blank" class="btn btn-small btn-outline">PDF Guides</a>
+                    </div>
+                </div>
+
+                <!-- OMEGAMON XE for Storage -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>OMEGAMON XE for Storage</h3>
+                        <span class="product-badge">Storage Management</span>
+                    </div>
+                    <p class="product-description">
+                        Specialized monitoring agent for storage management in z/OS environments.
+                        Helps prevent storage-related system outages with proactive monitoring.
+                    </p>
+                    <div class="product-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Storage performance monitoring</li>
+                            <li>Capacity planning and analysis</li>
+                            <li>Storage-related outage prevention</li>
+                            <li>DASD and tape monitoring</li>
+                            <li>Storage configuration tracking</li>
+                            <li>Performance tuning guidance</li>
+                        </ul>
+                    </div>
+                    <div class="product-links">
+                        <a href="https://www.ibm.com/docs/en/om-stor/5.4" target="_blank" class="btn btn-small">Documentation</a>
+                        <a href="https://www.ibm.com/support/pages/ibm-omegamon-storage-zos" target="_blank" class="btn btn-small btn-outline">Support</a>
+                    </div>
+                </div>
+
+                <!-- OMEGAMON XE for Networks -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>OMEGAMON XE for Networks</h3>
+                        <span class="product-badge">Network Monitoring</span>
+                    </div>
+                    <p class="product-description">
+                        Monitor and manage TCP/IP and VTAM resources in z/OS environments.
+                        Proactively fine-tune network performance and troubleshoot issues.
+                    </p>
+                    <div class="product-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>TCP/IP monitoring on z/OS</li>
+                            <li>VTAM resource tracking</li>
+                            <li>Network performance analysis</li>
+                            <li>WebSphere, CICS, DB2, IMS network diagnostics</li>
+                            <li>Proactive performance tuning</li>
+                            <li>Network troubleshooting tools</li>
+                        </ul>
+                    </div>
+                    <div class="product-links">
+                        <a href="https://www.ibm.com/docs/en/omegamon-networks/5.3.0" target="_blank" class="btn btn-small">Documentation</a>
+                        <a href="https://www.ibm.com/docs/en/omegamon-networks/5.5.0" target="_blank" class="btn btn-small btn-outline">Latest Version</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Installation Section -->
+    <section id="installation" class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Installation Guide</h2>
+            <p class="section-intro">
+                OMEGAMON products are installed on z/OS using SMP/E (System Modification Program/Extended).
+                Follow these guidelines for successful installation and deployment.
+            </p>
+
+            <div class="installation-content">
+                <div class="installation-steps">
+                    <h3>Installation Overview</h3>
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Prerequisites and Planning</h4>
+                            <p>Review hardware and software requirements, verify system configuration compatibility, and plan your OMEGAMON deployment strategy.</p>
+                            <ul>
+                                <li>Verify z/OS version compatibility</li>
+                                <li>Check disk space requirements</li>
+                                <li>Review prerequisite software</li>
+                                <li>Plan SMP/E CSI zone structure</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Order ServerPac</h4>
+                            <p>Order a ServerPac containing the required OMEGAMON components from IBM. ServerPac simplifies the installation process.</p>
+                            <ul>
+                                <li>Select OMEGAMON products needed</li>
+                                <li>Specify target system information</li>
+                                <li>Configure installation options</li>
+                                <li>Receive ServerPac delivery</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>SMP/E Installation</h4>
+                            <p>Install OMEGAMON components using SMP/E. Use separate CSI zones for different OMEGAMON versions to maintain flexibility.</p>
+                            <ul>
+                                <li>Create SMP/E work datasets</li>
+                                <li>Define target and distribution zones</li>
+                                <li>Execute SMP/E RECEIVE</li>
+                                <li>Apply PTFs and maintenance</li>
+                                <li>Execute SMP/E APPLY and ACCEPT</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Configuration</h4>
+                            <p>Use Configuration Manager or PARMGEN to create the runtime environment and configure OMEGAMON agents.</p>
+                            <ul>
+                                <li>Run Configuration Manager</li>
+                                <li>Define runtime environments (RTEs)</li>
+                                <li>Configure monitoring agents</li>
+                                <li>Set up started tasks</li>
+                                <li>Configure VTAM nodes</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h4>Verification and Testing</h4>
+                            <p>Verify the installation, start OMEGAMON components, and test monitoring capabilities.</p>
+                            <ul>
+                                <li>Start OMEGAMON started tasks</li>
+                                <li>Verify agent connectivity</li>
+                                <li>Test Enhanced 3270 UI access</li>
+                                <li>Validate monitoring data collection</li>
+                                <li>Configure initial workspaces</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="installation-resources">
+                    <h3>Installation Resources</h3>
+                    <div class="resource-box">
+                        <h4>📚 Official Documentation</h4>
+                        <ul>
+                            <li><a href="https://www.ibm.com/docs/en/om-shared?topic=omegamon-installation-configuration" target="_blank">Installation and Configuration Overview</a></li>
+                            <li><a href="https://www.ibm.com/docs/en/om-shared?topic=qsg-step-3-perform-smpe-installation-components-that-run-zos" target="_blank">SMP/E Installation Guide</a></li>
+                            <li><a href="https://www.ibm.com/docs/en/om-shared?topic=installation-basic-upgrade-requirements" target="_blank">Upgrade Requirements</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-box">
+                        <h4>🎥 Video Tutorials</h4>
+                        <ul>
+                            <li><a href="https://www.youtube.com/watch?v=6tMZrXbONcM" target="_blank">Installing OMEGAMON in less than 30 minutes</a></li>
+                            <li><a href="https://www.youtube.com/watch?v=FuFTOmZO9YE" target="_blank">Enhanced OMEGAMON Implementation</a></li>
+                            <li><a href="https://www.youtube.com/watch?v=FnsYKgxs7h0" target="_blank">Configuration Manager Demo</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-box tips-box">
+                        <h4>💡 Installation Tips</h4>
+                        <ul>
+                            <li>Use separate SMP/E CSI zones for different versions</li>
+                            <li>Document your installation parameters</li>
+                            <li>Test in a non-production environment first</li>
+                            <li>Keep installation logs for troubleshooting</li>
+                            <li>Review all prerequisite software before starting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Configuration Section -->
+    <section id="configuration" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Configuration & Customization</h2>
+            <p class="section-intro">
+                Configure OMEGAMON to meet your specific monitoring requirements. Customize workspaces,
+                set thresholds, and integrate with enterprise management tools.
+            </p>
+
+            <div class="config-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="runtime">Runtime Environment</button>
+                    <button class="tab-button" data-tab="e3270">Enhanced 3270 UI</button>
+                    <button class="tab-button" data-tab="thresholds">Thresholds & Alerts</button>
+                    <button class="tab-button" data-tab="workspaces">Workspaces</button>
+                </div>
+
+                <div class="tab-content active" id="runtime">
+                    <h3>Runtime Environment Configuration</h3>
+                    <p>The runtime environment (RTE) defines how OMEGAMON agents operate in your z/OS environment.</p>
+                    
+                    <div class="config-grid">
+                        <div class="config-card">
+                            <h4>Configuration Manager</h4>
+                            <p>Use IBM Z Configuration Manager to create and manage runtime environments:</p>
+                            <ul>
+                                <li>Define started task names</li>
+                                <li>Configure VTAM node settings</li>
+                                <li>Set up data collection parameters</li>
+                                <li>Specify storage requirements</li>
+                                <li>Configure communication settings</li>
+                            </ul>
+                        </div>
+                        <div class="config-card">
+                            <h4>PARMGEN Method</h4>
+                            <p>Alternative configuration approach using PARMGEN:</p>
+                            <ul>
+                                <li>Edit parameter members</li>
+                                <li>Run PARMGEN jobs</li>
+                                <li>Generate runtime JCL</li>
+                                <li>Customize for your environment</li>
+                                <li>Deploy to production</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="code-example">
+                        <h4>Sample Configuration Parameters</h4>
+                        <pre><code>// Sample OMEGAMON Runtime Configuration
+//
+// Started Task Name: OMEGAMON
+// VTAM Node: OMEGAAPPL
+// Port: 1918
+//
+RTE_NAME=OMEGAPRD
+VTAM_APPLID=OMEGAAPPL
+TCP_PORT=1918
+TEMS_NAME=HUB_TEMS
+COLLECTION_INTERVAL=60
+HISTORY_RETENTION=30</code></pre>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="e3270">
+                    <h3>Enhanced 3270 UI Configuration</h3>
+                    <p>The Enhanced 3270 User Interface provides a modern, customizable interface for OMEGAMON monitoring.</p>
+                    
+                    <div class="config-grid">
+                        <div class="config-card">
+                            <h4>Initial Setup</h4>
+                            <ul>
+                                <li>Ensure runtime environment is running (xxxxTOM STC)</li>
+                                <li>Configure FIRSTWS parameter for initial workspace</li>
+                                <li>Set up SAF authentication</li>
+                                <li>Define user access permissions</li>
+                                <li>Configure application trace settings</li>
+                            </ul>
+                        </div>
+                        <div class="config-card">
+                            <h4>Customization Options</h4>
+                            <ul>
+                                <li>Customize color schemes</li>
+                                <li>Define default workspaces per user</li>
+                                <li>Configure keyboard shortcuts</li>
+                                <li>Set up workspace navigation</li>
+                                <li>Customize panel layouts</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="resource-links">
+                        <a href="https://www.ibm.com/docs/SSXS8U_5.5.0/com.ibm.omegamon_ims.doc/p_c/pcg_e3270ui_cfg.htm" target="_blank" class="btn btn-small">E3270 UI Configuration Guide</a>
+                        <a href="https://mediacenter.ibm.com/media/Getting+Started+with+IBM+OMEGAMON+E3270+UI+Training+Video/1_pqvhsebu" target="_blank" class="btn btn-small btn-outline">Training Video</a>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="thresholds">
+                    <h3>Threshold & Alert Configuration</h3>
+                    <p>Configure thresholds to proactively monitor system health and receive alerts for out-of-range conditions.</p>
+                    
+                    <div class="config-grid">
+                        <div class="config-card">
+                            <h4>Threshold Management</h4>
+                            <ul>
+                                <li>Copy predefined threshold members (e.g., KN3THRSH)</li>
+                                <li>Modify thresholds for your environment</li>
+                                <li>Define warning and critical levels</li>
+                                <li>Set up threshold highlighting</li>
+                                <li>Save custom definitions</li>
+                            </ul>
+                        </div>
+                        <div class="config-card">
+                            <h4>Alert Configuration</h4>
+                            <ul>
+                                <li>Configure notification methods</li>
+                                <li>Set up alert icons and messages</li>
+                                <li>Define command/message notifications</li>
+                                <li>Integrate expert advice</li>
+                                <li>Create alert history logs</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="best-practices-box">
+                        <h4>Best Practices for Threshold Configuration</h4>
+                        <ul>
+                            <li>Start with IBM-provided default thresholds</li>
+                            <li>Adjust based on your baseline performance</li>
+                            <li>Avoid alert fatigue with appropriate levels</li>
+                            <li>Document threshold changes</li>
+                            <li>Review and tune thresholds regularly</li>
+                            <li>Test alerts before production deployment</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="workspaces">
+                    <h3>Workspace Customization</h3>
+                    <p>Create custom workspaces tailored to your monitoring needs and operational workflows.</p>
+                    
+                    <div class="config-grid">
+                        <div class="config-card">
+                            <h4>Workspace Features</h4>
+                            <ul>
+                                <li>Organize views in tree structures</li>
+                                <li>Define custom reports</li>
+                                <li>Configure data sorting and filtering</li>
+                                <li>Create personalized monitoring interfaces</li>
+                                <li>Link related workspaces</li>
+                            </ul>
+                        </div>
+                        <div class="config-card">
+                            <h4>Workspace Types</h4>
+                            <ul>
+                                <li>System overview workspaces</li>
+                                <li>Subsystem-specific views</li>
+                                <li>Performance analysis workspaces</li>
+                                <li>Alert and event consoles</li>
+                                <li>Custom dashboard layouts</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="resource-links">
+                        <a href="https://www.ibm.com/support/pages/customizing-omegamon-enhanced-3270-ui-initial-workspace-and-log-profile" target="_blank" class="btn btn-small">Workspace Customization Guide</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monitoring Capabilities Section -->
+    <section id="monitoring" class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Monitoring Capabilities</h2>
+            <p class="section-intro">
+                OMEGAMON provides comprehensive monitoring capabilities across all z/OS subsystems with
+                real-time data collection, historical analysis, and intelligent alerting.
+            </p>
+
+            <div class="monitoring-grid">
+                <div class="monitoring-card">
+                    <div class="monitoring-icon">📈</div>
+                    <h3>Real-Time Performance Monitoring</h3>
+                    <p>Monitor system and subsystem performance in real-time with near-instantaneous metric updates.</p>
+                    <ul>
+                        <li>Live performance dashboards</li>
+                        <li>CPU, memory, and I/O tracking</li>
+                        <li>Transaction response times</li>
+                        <li>Resource utilization metrics</li>
+                        <li>Bottleneck identification</li>
+                    </ul>
+                </div>
+
+                <div class="monitoring-card">
+                    <div class="monitoring-icon">📊</div>
+                    <h3>Historical Data Collection</h3>
+                    <p>Collect and store performance data over extended periods for trend analysis and capacity planning.</p>
+                    <ul>
+                        <li>Long-term data retention</li>
+                        <li>Trend analysis and reporting</li>
+                        <li>Baseline establishment</li>
+                        <li>Capacity planning insights</li>
+                        <li>Historical comparisons</li>
+                    </ul>
+                </div>
+
+                <div class="monitoring-card">
+                    <div class="monitoring-icon">🔔</div>
+                    <h3>Alert & Threshold Management</h3>
+                    <p>Proactive alerting system with customizable thresholds and intelligent notification routing.</p>
+                    <ul>
+                        <li>Dynamic threshold management</li>
+                        <li>Multi-level alert severity</li>
+                        <li>Automated notifications</li>
+                        <li>Alert correlation</li>
+                        <li>Expert advice integration</li>
+                    </ul>
+                </div>
+
+                <div class="monitoring-card">
+                    <div class="monitoring-icon">📋</div>
+                    <h3>Reporting & Analysis</h3>
+                    <p>Comprehensive reporting capabilities with multiple visualization formats and export options.</p>
+                    <ul>
+                        <li>Customizable reports</li>
+                        <li>Multiple visualization formats</li>
+                        <li>Batch reporting</li>
+                        <li>Export to spreadsheets</li>
+                        <li>Scheduled report generation</li>
+                    </ul>
+                </div>
+
+                <div class="monitoring-card">
+                    <div class="monitoring-icon">🎯</div>
+                    <h3>Service Level Analysis</h3>
+                    <p>Track service level objectives and performance goals across your z/OS environment.</p>
+                    <ul>
+                        <li>SLA monitoring and tracking</li>
+                        <li>Performance goal management</li>
+                        <li>Service class analysis</li>
+                        <li>Workload prioritization</li>
+                        <li>Goal achievement reporting</li>
+                    </ul>
+                </div>
+
+                <div class="monitoring-card">
+                    <div class="monitoring-icon">🔍</div>
+                    <h3>Root Cause Analysis</h3>
+                    <p>Advanced diagnostic capabilities to quickly identify and resolve performance issues.</p>
+                    <ul>
+                        <li>Exception detection</li>
+                        <li>Automated problem identification</li>
+                        <li>Correlation analysis</li>
+                        <li>Drill-down capabilities</li>
+                        <li>Expert system guidance</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="monitoring-subsystems">
+                <h3>Subsystem-Specific Monitoring</h3>
+                <div class="subsystem-accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>z/OS System Monitoring</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li>LPAR performance and resource utilization</li>
+                                <li>System address space monitoring (JES2, JES3, TSO)</li>
+                                <li>Workload Manager (WLM) metrics</li>
+                                <li>Storage management (real, auxiliary, virtual)</li>
+                                <li>CPU utilization and processor metrics</li>
+                                <li>I/O subsystem performance</li>
+                                <li>Unix System Services monitoring</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>DB2 Performance Monitoring</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li>SQL statement performance analysis</li>
+                                <li>Buffer pool efficiency monitoring</li>
+                                <li>Lock contention detection</li>
+                                <li>Thread activity tracking</li>
+                                <li>Log activity and checkpoint monitoring</li>
+                                <li>EDM pool utilization</li>
+                                <li>Dynamic statement cache analysis</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>CICS Transaction Monitoring</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li>Transaction response time tracking</li>
+                                <li>Task and program monitoring</li>
+                                <li>File and temporary storage analysis</li>
+                                <li>CICS region performance metrics</li>
+                                <li>Transaction class monitoring</li>
+                                <li>CICS Transaction Gateway tracking</li>
+                                <li>CICSPlex integration</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>IMS Monitoring</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li>IMS transaction monitoring</li>
+                                <li>Database performance tracking</li>
+                                <li>Message queue monitoring</li>
+                                <li>IMSplex environment support</li>
+                                <li>Coupling facility statistics</li>
+                                <li>Shared queue monitoring</li>
+                                <li>Database lock analysis</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>MQ Messaging Monitoring</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <ul>
+                                <li>Queue manager performance</li>
+                                <li>Queue depth monitoring</li>
+                                <li>Channel activity tracking</li>
+                                <li>Message flow analysis</li>
+                                <li>Application connectivity monitoring</li>
+                                <li>Cluster queue manager tracking</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integration Section -->
+    <section id="integration" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Enterprise Integration</h2>
+            <p class="section-intro">
+                OMEGAMON integrates seamlessly with IBM's enterprise management ecosystem,
+                providing unified monitoring and AI-powered operations.
+            </p>
+
+            <div class="integration-grid">
+                <div class="integration-card featured">
+                    <h3>IBM Tivoli Monitoring (ITM)</h3>
+                    <p>
+                        OMEGAMON integrates with IBM Tivoli Monitoring to provide a unified monitoring platform
+                        with centralized management through the Tivoli Enterprise Portal.
+                    </p>
+                    <div class="integration-features">
+                        <h4>Integration Capabilities:</h4>
+                        <ul>
+                            <li>Common front-end through Tivoli Enterprise Portal (TEP)</li>
+                            <li>Unified workspace across multiple OMEGAMON products</li>
+                            <li>Centralized situation and policy management</li>
+                            <li>Cross-product workspace linking</li>
+                            <li>TEMS REST services for custom integrations</li>
+                            <li>Consolidated alerting and event management</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.ibm.com/docs/en/om-shared?topic=63x-overview" target="_blank" class="btn btn-small">Integration Guide</a>
+                </div>
+
+                <div class="integration-card featured">
+                    <h3>Cloud Pak for Watson AIOps</h3>
+                    <p>
+                        Stream OMEGAMON metrics to IBM Cloud Pak for Watson AIOps for AI-driven unified operations
+                        and intelligent automation across complex IT environments.
+                    </p>
+                    <div class="integration-features">
+                        <h4>AIOps Capabilities:</h4>
+                        <ul>
+                            <li>AI-powered anomaly detection</li>
+                            <li>Intelligent event correlation</li>
+                            <li>Predictive analytics and insights</li>
+                            <li>Automated incident resolution</li>
+                            <li>Cross-platform observability</li>
+                            <li>Integration with Instana and Elastic</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.ibm.com/products/z-integration-observability" target="_blank" class="btn btn-small">Learn More</a>
+                </div>
+
+                <div class="integration-card">
+                    <h3>IBM Z Integration for Observability</h3>
+                    <p>
+                        Enable streaming of OMEGAMON metrics to open AIOps platforms for centralized monitoring
+                        and modern observability practices.
+                    </p>
+                    <ul>
+                        <li>Kubernetes operator-based deployment</li>
+                        <li>Integration with Grafana dashboards</li>
+                        <li>Modern UI with OMEGAMON Data Requester</li>
+                        <li>Open standards support</li>
+                    </ul>
+                </div>
+
+                <div class="integration-card">
+                    <h3>System Automation</h3>
+                    <p>
+                        Integrate OMEGAMON with IBM System Automation for z/OS to enable automated
+                        response to system events and conditions.
+                    </p>
+                    <ul>
+                        <li>Automated problem resolution</li>
+                        <li>Policy-based automation</li>
+                        <li>NetView integration</li>
+                        <li>Asset management integration</li>
+                    </ul>
+                </div>
+
+                <div class="integration-card">
+                    <h3>REST Services</h3>
+                    <p>
+                        Leverage TEMS REST services to integrate OMEGAMON data into custom applications,
+                        dashboards, and third-party analytical tools.
+                    </p>
+                    <ul>
+                        <li>RESTful API access</li>
+                        <li>Custom dashboard creation</li>
+                        <li>Automation workflow integration</li>
+                        <li>Third-party tool connectivity</li>
+                    </ul>
+                </div>
+
+                <div class="integration-card">
+                    <h3>Tivoli Common Reporting (TCR)</h3>
+                    <p>
+                        Generate comprehensive reports combining data from multiple OMEGAMON products
+                        and other Tivoli monitoring agents.
+                    </p>
+                    <ul>
+                        <li>Cross-product reporting</li>
+                        <li>Historical data analysis</li>
+                        <li>Custom report templates</li>
+                        <li>Scheduled report generation</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="integration-architecture">
+                <h3>Integration Architecture</h3>
+                <p>
+                    OMEGAMON's flexible architecture enables integration at multiple levels,
+                    from data collection to presentation and automation.
+                </p>
+                <div class="architecture-layers">
+                    <div class="layer">
+                        <h4>Presentation Layer</h4>
+                        <p>Enhanced 3270 UI, Tivoli Enterprise Portal, Grafana, Custom Dashboards</p>
+                    </div>
+                    <div class="layer">
+                        <h4>Integration Layer</h4>
+                        <p>REST APIs, TEMS Services, Cloud Pak Connectors, Kubernetes Operators</p>
+                    </div>
+                    <div class="layer">
+                        <h4>Data Collection Layer</h4>
+                        <p>OMEGAMON Agents, Monitoring Services, Data Collectors</p>
+                    </div>
+                    <div class="layer">
+                        <h4>z/OS Platform</h4>
+                        <p>z/OS, DB2, CICS, IMS, MQ, Storage, Networks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Resources & Documentation</h2>
+            <p class="section-intro">
+                Comprehensive collection of official IBM documentation, educational videos,
+                and community resources for OMEGAMON systems programmers.
+            </p>
+
+            <!-- Documentation -->
+            <div class="resources-section">
+                <h3>📚 Official IBM Documentation</h3>
+                <div class="doc-categories">
+
+                    <div class="doc-category">
+                        <h4>OMEGAMON XE for z/OS</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/omegamon-for-zos/5.3.0" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE on z/OS 5.3.0 Documentation Library</span>
+                                    <span class="doc-desc">Main documentation library for OMEGAMON XE on z/OS including deployment and configuration guidance</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/omegamon-for-zos/5.3.0" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE on z/OS Product Overview</span>
+                                    <span class="doc-desc">Introduction to OMEGAMON XE for z/OS with real-time performance monitoring capabilities</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/products/z-omegamon-ai-zos" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">IBM Z OMEGAMON AI for z/OS Product Page</span>
+                                    <span class="doc-desc">Official product page with features and capabilities overview</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>OMEGAMON XE for DB2 Performance Expert</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-db2-pe/5.3.0?topic=53-product-overview" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE for DB2 PE 5.3.0 Product Overview</span>
+                                    <span class="doc-desc">Comprehensive performance analysis, monitoring, and tuning tool for DB2 on z/OS</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-db2-pe/5.3.0?topic=started-quick-start-guide" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE for DB2 PE Quick Start Guide</span>
+                                    <span class="doc-desc">Quick start guide for getting started with DB2 Performance Expert</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-db2-pe/5.5.0?topic=overview-components" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE for DB2 PE 5.5.0 Components Overview</span>
+                                    <span class="doc-desc">Detailed overview of DB2 Performance Expert components and architecture</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>OMEGAMON XE for CICS</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/omegamon-for-cics/5.6.0?topic=guide-omegamon-cics" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">IBM Z OMEGAMON for CICS 5.6.0 User's Guide</span>
+                                    <span class="doc-desc">Comprehensive user guide for OMEGAMON XE for CICS with central management capabilities</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/omegamon-for-cics/5.5.0?topic=guide-introducing-z-omegamon-cics" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON for CICS 5.5.0 Introduction Guide</span>
+                                    <span class="doc-desc">Introduction to IBM Z OMEGAMON for CICS monitoring and management</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/omegamon-for-cics/5.6.0?topic=planning-configuring" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON for CICS Planning and Configuration</span>
+                                    <span class="doc-desc">Planning and configuration guide for OMEGAMON XE for CICS</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>OMEGAMON XE for IMS</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/SSXS8U_5.5.0/com.ibm.omegamon_ims.doc/classic_ug/classic_landing.htm" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE for IMS 5.5.0 User's Guide</span>
+                                    <span class="doc-desc">User guide with operational information about OMEGAMON for IMS</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/support/pages/omegamon-xe-ims-v530-general-availability-notes" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE for IMS V5.3.0 General Availability Notes</span>
+                                    <span class="doc-desc">General availability notes and new features for OMEGAMON XE for IMS</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/products/omegamon-for-ims-on-zos" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON for IMS Product Page</span>
+                                    <span class="doc-desc">Official product page for OMEGAMON for IMS on z/OS</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>OMEGAMON XE for Messaging (MQ)</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-msg/7.3.0?topic=configuration-configuring-omegamon-xe-messaging-zos-parmgen-method" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE for Messaging 7.3.0 Configuration Guide</span>
+                                    <span class="doc-desc">Configuration instructions for OMEGAMON XE for Messaging on z/OS</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-msg/7.3.0?topic=2-downloadable-pdf-files" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE for Messaging Downloadable PDF Files</span>
+                                    <span class="doc-desc">Downloadable documentation PDFs for OMEGAMON XE for Messaging</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>OMEGAMON XE for Storage</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-stor/5.4" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON for Storage on z/OS 5.4.0 Documentation</span>
+                                    <span class="doc-desc">Complete documentation for OMEGAMON for Storage on z/OS</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/support/pages/ibm-omegamon-storage-zos" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON for Storage Support Page</span>
+                                    <span class="doc-desc">IBM Support page for OMEGAMON for Storage on z/OS</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>OMEGAMON XE for Networks</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/omegamon-networks/5.3.0" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON XE for Mainframe Networks 5.3.0 Documentation</span>
+                                    <span class="doc-desc">Documentation for monitoring TCP/IP and VTAM resources in z/OS environments</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/omegamon-networks/5.5.0" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON for Networks 5.5.0 Overview</span>
+                                    <span class="doc-desc">Product overview and monitoring capabilities for mainframe networks</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>Installation & Configuration</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-shared?topic=omegamon-installation-configuration" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON Installation and Configuration Overview</span>
+                                    <span class="doc-desc">Overview of OMEGAMON installation and configuration procedures</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-shared?topic=qsg-step-3-perform-smpe-installation-components-that-run-zos" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">SMP/E Installation Components for z/OS</span>
+                                    <span class="doc-desc">Step-by-step guide for SMP/E installation of OMEGAMON components</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-shared?topic=installation-basic-upgrade-requirements" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">Basic Upgrade Requirements</span>
+                                    <span class="doc-desc">Requirements and procedures for upgrading OMEGAMON installations</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>Integration & Advanced Topics</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/en/om-shared?topic=63x-overview" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON Shared Documentation 6.3.x Overview</span>
+                                    <span class="doc-desc">Overview of OMEGAMON integration with Tivoli Management Services</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/products/z-integration-observability" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">IBM Z Integration for Observability</span>
+                                    <span class="doc-desc">Integration of OMEGAMON metrics with AIOps platforms including Cloud Pak for Watson AIOps</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/docs/SSXS8U_5.5.0/com.ibm.omegamon_ims.doc/p_c/pcg_e3270ui_cfg.htm" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">Enhanced 3270 UI Configuration</span>
+                                    <span class="doc-desc">Configuration guide for OMEGAMON Enhanced 3270 User Interface</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.ibm.com/support/pages/customizing-omegamon-enhanced-3270-ui-initial-workspace-and-log-profile" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">Customizing Enhanced 3270 UI Initial Workspace</span>
+                                    <span class="doc-desc">Guide for customizing the initial workspace in Enhanced 3270 UI</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="doc-category">
+                        <h4>Best Practices & Performance</h4>
+                        <ul class="doc-list">
+
+                            <li>
+                                <a href="https://www.ibm.com/support/pages/sites/default/files/inline-files/$FILE/OMEGAMON%20Best%20Practices%20and%20Performance_Guidelines_V1%202020_0.pdf" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">OMEGAMON Best Practices and Performance Guidelines</span>
+                                    <span class="doc-desc">Comprehensive best practices and performance guidelines for OMEGAMON (PDF)</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.longpelaexpertise.com.au/ezine/ITMBeginners.php" target="_blank" rel="noopener noreferrer">
+                                    <span class="doc-title">IBM Tivoli Monitoring Beginners Guide</span>
+                                    <span class="doc-desc">Beginner's guide to IBM Tivoli Monitoring and OMEGAMON integration</span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Videos -->
+            <div class="resources-section">
+                <h3>🎥 Educational Videos</h3>
+                <div class="video-grid">
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/6tMZrXbONcM" 
+                                title="IBM Z Configuration Manager – Installing OMEGAMON in less than 30 minutes"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>IBM Z Configuration Manager – Installing OMEGAMON in less than 30 minutes</h4>
+                            <p>Comprehensive tutorial on OMEGAMON installation using IBM Z Configuration Manager</p>
+                            <div class="video-meta">
+                                <span class="video-source">GS UK Independent YouTube Channel</span>
+                                <span class="video-duration">44:48</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/FuFTOmZO9YE" 
+                                title="Enhanced OMEGAMON implementation and configuration with IBM Z"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>Enhanced OMEGAMON implementation and configuration with IBM Z</h4>
+                            <p>Architecture overview, runtime environment setup, migration procedures, and configuration management</p>
+                            <div class="video-meta">
+                                <span class="video-source">GS UK Independent YouTube Channel</span>
+                                <span class="video-duration">58:06</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/FnsYKgxs7h0" 
+                                title="IBM Z Monitoring Configuration Manager"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>IBM Z Monitoring Configuration Manager</h4>
+                            <p>Creating Runtime Environments (RTE) for OMEGAMON Agents</p>
+                            <div class="video-meta">
+                                <span class="video-source">Rocket Software YouTube Channel</span>
+                                <span class="video-duration">11:53</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-link-card">
+                            <div class="video-icon">🎬</div>
+                            <h4>Getting Started with IBM OMEGAMON E3270 UI Training Video</h4>
+                            <p>Official IBM training video for getting started with Enhanced 3270 UI</p>
+                            <a href="https://mediacenter.ibm.com/media/Getting+Started+with+IBM+OMEGAMON+E3270+UI+Training+Video/1_pqvhsebu" target="_blank" class="btn btn-small">Watch Video</a>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/B0RZy1LSz3o" 
+                                title="Getting Started with using E3270 UI with IBM OMEGAMON"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>Getting Started with using E3270 UI with IBM OMEGAMON</h4>
+                            <p>Initial workspace setup and configuration tips for E3270 UI</p>
+                            <div class="video-meta">
+                                <span class="video-source">Rocket Software YouTube Channel</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/LhfC9Qx2DCc" 
+                                title="OMEGAMON Enhanced 3270: Events Console and Situations"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>OMEGAMON Enhanced 3270: Events Console and Situations</h4>
+                            <p>Demonstration of Events Console and situation management in E3270 UI</p>
+                            <div class="video-meta">
+                                <span class="video-source">YouTube</span>
+                                <span class="video-duration">9:05</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/UflJOFwTI1Q" 
+                                title="Introduction to IBM Z OMEGAMON Monitor for z/OS"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>Introduction to IBM Z OMEGAMON Monitor for z/OS</h4>
+                            <p>E3270 UI navigation, service classes, LPAR overview, health checking</p>
+                            <div class="video-meta">
+                                <span class="video-source">Rocket Software YouTube Channel</span>
+                                <span class="video-duration">9:37</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/H2e_--jlbRE" 
+                                title="IBM OMEGAMON XE For z/OS V5.1 Demo"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>IBM OMEGAMON XE For z/OS V5.1 Demo</h4>
+                            <p>Product demonstration of OMEGAMON XE for z/OS version 5.1</p>
+                            <div class="video-meta">
+                                <span class="video-source">YouTube</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/aNTShlUl7qw" 
+                                title="Introducing IBM Z OMEGAMON Data Requester"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>Introducing IBM Z OMEGAMON Data Requester</h4>
+                            <p>New OMEGAMON UI with Grafana interface for modern monitoring</p>
+                            <div class="video-meta">
+                                <span class="video-source">YouTube</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/LgxX3sSiRuw" 
+                                title="OMEGAMON for Db2 Batch Reporting Capabilities"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>OMEGAMON for Db2 Batch Reporting Capabilities</h4>
+                            <p>Data collection, trace classes, and batch reporting architecture</p>
+                            <div class="video-meta">
+                                <span class="video-source">Rocket Software YouTube Channel</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/665MaDS2XPE" 
+                                title="OMEGAMON for Db2 Performance Expert Features"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>OMEGAMON for Db2 Performance Expert Features</h4>
+                            <p>Exception detection, root cause analysis, and threshold management</p>
+                            <div class="video-meta">
+                                <span class="video-source">Rocket Software YouTube Channel</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/AKuUMxRCQac" 
+                                title="CICS-DB2 Transaction Monitoring"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>CICS-DB2 Transaction Monitoring</h4>
+                            <p>Db2 Query Monitor and SQL Performance Analyzer integration</p>
+                            <div class="video-meta">
+                                <span class="video-source">Rocket Software YouTube Channel</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/bgpnK4ckv_4" 
+                                title="IBM Z OMEGAMON For CICS Service Level Analysis"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>IBM Z OMEGAMON For CICS Service Level Analysis</h4>
+                            <p>Performance monitoring, service class details, and goal tracking</p>
+                            <div class="video-meta">
+                                <span class="video-source">Rocket Software YouTube Channel</span>
+                                <span class="video-duration">4:12</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/oTMw07Kj7Xk" 
+                                title="Monitoring CICS and z/OS Connect Workload: Deep Dive"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>Monitoring CICS and z/OS Connect Workload: Deep Dive</h4>
+                            <p>Problem detection techniques and task history analysis</p>
+                            <div class="video-meta">
+                                <span class="video-source">YouTube</span>
+                                <span class="video-duration">10:32</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/JdkWv3v8SZM" 
+                                title="Setting Thresholds with IBM Z OMEGAMON for CICS"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>Setting Thresholds with IBM Z OMEGAMON for CICS</h4>
+                            <p>Tutorial on configuring thresholds in OMEGAMON for CICS</p>
+                            <div class="video-meta">
+                                <span class="video-source">YouTube</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Best Practices -->
+            <div class="resources-section">
+                <h3>💡 Best Practices for Systems Programmers</h3>
+                <div class="best-practices-grid">
+                    <div class="practice-card">
+                        <h4>Installation Best Practices</h4>
+                        <ul>
+                            <li>Always use separate SMP/E CSI zones for different OMEGAMON versions</li>
+                            <li>Document all installation parameters and customizations</li>
+                            <li>Test installations in non-production environments first</li>
+                            <li>Maintain detailed installation logs for troubleshooting</li>
+                            <li>Review all prerequisite software before beginning installation</li>
+                            <li>Use ServerPac for simplified installation process</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-card">
+                        <h4>Configuration Best Practices</h4>
+                        <ul>
+                            <li>Use Configuration Manager for consistent RTE creation</li>
+                            <li>Implement naming standards to prevent customization loss</li>
+                            <li>Never manually modify underlying configuration settings</li>
+                            <li>Document all threshold and alert customizations</li>
+                            <li>Test configuration changes in development first</li>
+                            <li>Keep backup copies of working configurations</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-card">
+                        <h4>Maintenance Best Practices</h4>
+                        <ul>
+                            <li>Load runtime libraries to upgraded maintenance levels</li>
+                            <li>Schedule maintenance during low-activity periods</li>
+                            <li>Review IBM support pages for known issues before upgrading</li>
+                            <li>Maintain maintenance history documentation</li>
+                            <li>Test maintenance in non-production first</li>
+                            <li>Have backout procedures ready before applying changes</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-card">
+                        <h4>Monitoring Best Practices</h4>
+                        <ul>
+                            <li>Establish performance baselines before setting thresholds</li>
+                            <li>Avoid alert fatigue with appropriate threshold levels</li>
+                            <li>Regularly review and tune alert thresholds</li>
+                            <li>Create custom workspaces for different operational roles</li>
+                            <li>Implement historical data retention policies</li>
+                            <li>Use service level analysis for goal tracking</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-card">
+                        <h4>Performance Tuning</h4>
+                        <ul>
+                            <li>Monitor OMEGAMON's own resource consumption</li>
+                            <li>Adjust data collection intervals based on needs</li>
+                            <li>Optimize historical data retention periods</li>
+                            <li>Use appropriate buffer sizes for data collection</li>
+                            <li>Balance monitoring detail with system overhead</li>
+                            <li>Regularly review and optimize workspace queries</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-card">
+                        <h4>Troubleshooting Tips</h4>
+                        <ul>
+                            <li>Check started task logs for error messages</li>
+                            <li>Verify VTAM connectivity for agents</li>
+                            <li>Review SAF security settings for access issues</li>
+                            <li>Use IBM support tools for diagnostic data collection</li>
+                            <li>Consult IBM Redbooks for implementation guidance</li>
+                            <li>Engage IBM support early for complex issues</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Resources -->
+            <div class="resources-section">
+                <h3>🔗 Additional Resources</h3>
+                <div class="additional-resources">
+                    <div class="resource-group">
+                        <h4>IBM Redbooks</h4>
+                        <ul>
+                            <li><a href="https://www.redbooks.ibm.com/redbooks/pdfs/sg247357.pdf" target="_blank">Implementing OMEGAMON XE for Messaging</a></li>
+                            <li><a href="https://www.redbooks.ibm.com/redbooks/pdfs/sg246768.pdf" target="_blank">IBM Tivoli Monitoring Implementation</a></li>
+                            <li><a href="https://www.redbooks.ibm.com/redbooks/pdfs/sg247443.pdf" target="_blank">OMEGAMON Best Practices</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-group">
+                        <h4>Community Resources</h4>
+                        <ul>
+                            <li><a href="https://community.ibm.com/community/user/ibmz-and-linuxone/communities/community-home?CommunityKey=e6c4c73e-8c8e-4c8e-b9e8-4e5c8e8e8e8e" target="_blank">IBM TechXchange Community</a></li>
+                            <li><a href="https://www.longpelaexpertise.com.au/ezine/ITMBeginners.php" target="_blank">ITM Beginners Guide</a></li>
+                            <li><a href="https://www.ibm.com/support/pages/ibm-omegamon" target="_blank">IBM Support Pages</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-group">
+                        <h4>Performance Guidelines</h4>
+                        <ul>
+                            <li><a href="https://www.ibm.com/support/pages/sites/default/files/inline-files/$FILE/OMEGAMON%20Best%20Practices%20and%20Performance_Guidelines_V1%202020_0.pdf" target="_blank">OMEGAMON Best Practices and Performance Guidelines (PDF)</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Reference -->
+            <div class="resources-section">
+                <h3>📋 Quick Reference</h3>
+                <div class="quick-ref-grid">
+                    <div class="quick-ref-card">
+                        <h4>Common Started Tasks</h4>
+                        <ul>
+                            <li><code>xxxxTOM</code> - OMEGAMON Enhanced 3270 UI</li>
+                            <li><code>xxxxRTE</code> - Runtime Environment</li>
+                            <li><code>TEMS</code> - Tivoli Enterprise Monitoring Server</li>
+                            <li><code>TEPS</code> - Tivoli Enterprise Portal Server</li>
+                        </ul>
+                    </div>
+
+                    <div class="quick-ref-card">
+                        <h4>Key Configuration Files</h4>
+                        <ul>
+                            <li><code>KN3THRSH</code> - Threshold definitions</li>
+                            <li><code>KDSENV</code> - Environment variables</li>
+                            <li><code>RKANPARU</code> - Runtime parameters</li>
+                            <li><code>KxxPARMS</code> - Product-specific parameters</li>
+                        </ul>
+                    </div>
+
+                    <div class="quick-ref-card">
+                        <h4>Important Ports</h4>
+                        <ul>
+                            <li><code>1918</code> - Default TEMS port</li>
+                            <li><code>15200</code> - Default TEPS HTTP port</li>
+                            <li><code>15201</code> - Default TEPS HTTPS port</li>
+                            <li><code>3660</code> - Default Hub TEMS port</li>
+                        </ul>
+                    </div>
+
+                    <div class="quick-ref-card">
+                        <h4>Useful Commands</h4>
+                        <ul>
+                            <li><code>F xxxxTOM,STATUS</code> - Check TOM status</li>
+                            <li><code>F xxxxRTE,DISPLAY</code> - Display RTE info</li>
+                            <li><code>KCIJPLCL</code> - Configuration Manager</li>
+                            <li><code>tacmd</code> - Tivoli command-line interface</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="images/owl.ico" alt="zSYSPROG Logo" class="footer-logo">
+                    <h3>zSYSPROG</h3>
+                    <p>Comprehensive resources for IBM OMEGAMON systems programmers</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#installation">Installation</a></li>
+                        <li><a href="#configuration">Configuration</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#monitoring">Monitoring</a></li>
+                        <li><a href="#integration">Integration</a></li>
+                        <li><a href="#resources">Documentation</a></li>
+                        <li><a href="https://www.ibm.com/docs/en/omegamon-for-zos/5.3.0" target="_blank">IBM Docs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>IBM Resources</h4>
+                    <ul>
+                        <li><a href="https://www.ibm.com/products/z-omegamon-ai-zos" target="_blank">OMEGAMON Product Page</a></li>
+                        <li><a href="https://community.ibm.com/" target="_blank">IBM Community</a></li>
+                        <li><a href="https://www.ibm.com/support/" target="_blank">IBM Support</a></li>
+                        <li><a href="https://www.redbooks.ibm.com/" target="_blank">IBM Redbooks</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 zSYSPROG. Educational resource for IBM OMEGAMON systems programmers.</p>
+                <p>IBM, OMEGAMON, z/OS, DB2, CICS, IMS, and Tivoli are trademarks of International Business Machines Corporation.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <span>↑</span>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/interactions.js"></script>
+</body>
+</html>
